@@ -1,0 +1,22 @@
+Objects:
+  - name: Player
+    Components:
+      - type: SpriteComponent
+        texture: hero
+      - type: BodyComponent
+        x: 100
+        y: 200
+      - type: ControllerComponent
+
+  - name: Enemy
+    Components:
+      - type: SpriteComponent
+        texture: enemy
+      - type: BodyComponent
+        x: 300
+        y: 400
+      - type: SlideComponent
+        speed: 10
+        left: 100
+        right: 200
+      - type: BobComponent
