@@ -38,3 +38,9 @@ The `ComponentFactory` creates components based on their types and settings in `
 ## Configuration
 
 Game objects and their components are defined in `game.yaml`. The `ComponentFactory` reads this configuration and creates the corresponding components when the game starts.
+
+## Game Demo
+
+The screenshot below shows the game running with the player and enemy objects. The player is controlled by the keyboard, while the enemy demonstrates the sliding and bobbing behaviors.
+
+![Game demo screenshot](images/game-demo.png)
